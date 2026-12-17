@@ -1,86 +1,132 @@
 # DataStats
 
-Sistema de encuesta digital de bajo costo para recolectar y analizar de forma automática la percepción de los usuarios sobre sus proveedores de Internet en Bolivia (Entel, Tigo, Viva y otros).
+**Sistema de encuesta digital y análisis de la experiencia de los usuarios con proveedores de Internet en Bolivia.**
 
-Proyecto de la materia **Probabilidad y Estadística** · Ingeniería de Sistemas · Cochabamba, Bolivia · 2026
+Proyecto académico de la materia **Probabilidad y Estadística**  
+Carrera: Ingeniería de Sistemas  
+Cochabamba, Bolivia · 2026
+
+---
+
+## Descripción del proyecto
+
+DataStats es una aplicación de escritorio desarrollada para registrar, consultar y organizar información sobre la experiencia de los usuarios con sus proveedores de servicios de Internet (ISP) en Bolivia.
+
+El sistema permite recopilar respuestas mediante un formulario digital y almacenarlas para su posterior consulta y análisis. La información está orientada a conocer la percepción de los usuarios sobre aspectos como el proveedor contratado, el costo del servicio, la velocidad de conexión, la satisfacción y los problemas experimentados.
+
+Entre los proveedores considerados se encuentran Entel, Tigo, Viva y otros.
 
 ## Objetivo
 
-Desarrollar un sistema de encuesta digital de bajo costo, capaz de recolectar y analizar de forma automática la percepción de los usuarios sobre los proveedores de Internet, generando resultados estadísticos claros y visualizaciones comprensibles.
+Desarrollar una aplicación de escritorio que facilite la recolección y organización de información sobre la experiencia de los usuarios con los proveedores de Internet en Bolivia, permitiendo disponer de datos para su análisis mediante herramientas estadísticas.
 
-> Nota: el objetivo general y los específicos se están unificando con el documento del proyecto (ver Issue "Unificar objetivo general y específicos").
+## Tecnologías utilizadas
 
-## Cómo funciona
+| Tecnología | Utilidad |
+|---|---|
+| C# | Lenguaje de programación utilizado para desarrollar el sistema. |
+| Windows Forms | Tecnología utilizada para construir la interfaz gráfica de la aplicación. |
+| .NET 10 | Plataforma de desarrollo y ejecución del programa. |
+| Visual Studio Community | Entorno de desarrollo utilizado. |
+| CSV | Formato utilizado para almacenar las respuestas de las encuestas. |
+| GitHub | Control de versiones y almacenamiento del código fuente. |
 
-| Componente | Función |
-| --- | --- |
-| Raspberry Pi | Equipo económico y autónomo donde corre el sistema, incluso sin Internet permanente |
-| Python + pandas | Procesa el archivo CSV y calcula frecuencias, porcentajes, promedios y tablas de contingencia |
-| Apache Superset | Tablero con gráficos interactivos (barras, circulares, tablas) |
+## Funcionamiento del sistema
 
-## Equipo
+DataStats está organizado en diferentes secciones que permiten trabajar con las encuestas.
 
-| Integrante | Rol |
-| --- | --- |
-| Tiago Niño de Guzmán Salazar | Diseño y planificación de la encuesta |
-| Liliana Chambi Colque | Recolección y organización de datos |
-| Juan Denilson Mamani Quispe | Análisis de resultados |
+### 1. Menú principal
 
-- **Docente:** Diego Patrick Cárdenas Sejas
-- **Carrera:** Ingeniería de Sistemas
+Es la pantalla inicial de la aplicación. Desde ella se puede acceder a las principales opciones del sistema:
 
-## Estructura del repositorio
+- Nueva encuesta.
+- Ver resultados.
+- Consultar encuestas.
+- Información.
+- Salir.
 
-```
-PEP3-2026-DataStats/
-├── README.md
-├── CONTRIBUTING.md          # reglas de trabajo del equipo (pendiente)
-├── docs/
-│   ├── 01-planificacion/    # Gantt, cronograma
-│   ├── 02-requisitos/       # documento del proyecto, objetivos, metodología
-│   ├── 03-diseno/           # arquitectura, diagramas, modelo de datos
-│   ├── 04-presentaciones/   # presentaciones por entrega
-│   ├── 05-reuniones/        # actas, una por reunión con fecha
-│   └── 06-entregables/      # versiones finales por hito
-├── src/                     # código fuente (script de Python, formulario)
-├── tests/                   # pruebas
-├── data/
-│   ├── raw/                 # respuestas originales, no se modifican
-│   └── processed/           # datos limpios
-├── notebooks/               # análisis exploratorios
-├── assets/                  # imágenes y recursos
-└── .github/                 # plantillas de issues y pull requests
-```
+### 2. Registro de encuestas
 
-## Documentos clave
+El sistema dispone de un formulario digital para registrar la experiencia de los usuarios con su proveedor de Internet.
 
-- Documento del proyecto: `docs/02-requisitos/DataStats_documento.docx`
-- Diagrama de Gantt: `docs/01-planificacion/Diagrama_de_Gantt_DataStats.pdf`
-- Tablero de tareas: pestaña **Projects** de este repositorio (pendiente de crear)
+El cuestionario contempla preguntas relacionadas con:
 
-## Cronograma resumido (8 semanas)
+- Proveedor de Internet utilizado.
+- Pago mensual del servicio.
+- Velocidad de conexión contratada.
+- Nivel de satisfacción.
+- Estabilidad del servicio.
+- Problemas experimentados.
+- Recomendación del proveedor.
+- Aspectos que deberían mejorar.
 
-| Hito | Semanas | Contenido |
-| --- | --- | --- |
-| 1. Planificación | 1-3 | Carátula, introducción, objetivos, metodología y cuestionario |
-| 2. Sistema y recolección | 2-5 | Raspberry Pi, script de Python, Superset y aplicación de la encuesta |
-| 3. Datos y análisis | 5-7 | Tabla general, resumen, gráficos, análisis y conclusiones |
-| 4. Cierre y entrega | 8 | Bibliografía, revisión final y entrega |
+### 3. Almacenamiento de información
 
-## Estado actual
+Las respuestas se almacenan en archivos CSV, lo que permite conservar los registros y utilizarlos posteriormente para su consulta y procesamiento.
 
-- [x] Documento del proyecto (primera versión)
-- [x] Diagrama de Gantt
-- [ ] Cuestionario final
-- [ ] Sistema funcionando en la Raspberry Pi
-- [ ] Encuesta aplicada
+### 4. Consulta de encuestas
+
+La aplicación cuenta con una sección destinada a consultar los registros almacenados, facilitando la revisión de la información recopilada.
+
+### 5. Análisis estadístico
+
+La información recopilada constituye la base para el análisis estadístico del proyecto. Se consideran medidas y procedimientos como frecuencias, porcentajes, promedios y tablas de resumen, de acuerdo con las variables de la encuesta.
+
+---
+
+## Estructura del proyecto
+
+El código fuente está organizado para separar la interfaz gráfica, los modelos de información, los servicios y el almacenamiento de datos.
+
+| Carpeta | Función |
+|---|---|
+| `Forms/` | Formularios e interfaces de Windows Forms. |
+| `Models/` | Clases que representan la información de las encuestas. |
+| `Services/` | Lógica para guardar y recuperar información. |
+| `Data/` | Archivos utilizados para almacenar los registros. |
+
+La estructura facilita el mantenimiento del código y la incorporación de nuevas funcionalidades.
+
+## Equipo de trabajo
+
+| Integrante | Responsabilidad |
+|---|---|
+| Tiago Niño de Guzmán Salazar | Diseño y planificación de la encuesta. |
+| Liliana Chambi Colque | Recolección y organización de datos. |
+| Juan Denilson Mamani Quispe | Análisis de resultados. |
+
+**Docente:** Diego Patrick Cárdenas Sejas  
+**Carrera:** Ingeniería de Sistemas
+
+## Requisitos para ejecutar el proyecto
+
+- Windows.
+- Visual Studio Community.
+- .NET 10 SDK.
+- Archivos del proyecto DataStats.
 
 ## Cómo ejecutar el proyecto
 
-*Pendiente: se completará cuando exista el código (requisitos, instalación y uso).*
+1. Descargar o clonar el repositorio.
+2. Abrir la solución del proyecto en Visual Studio.
+3. Comprobar que se encuentre instalado .NET 10.
+4. Establecer el proyecto de Windows Forms como proyecto de inicio.
+5. Ejecutar la aplicación mediante el botón **Iniciar** de Visual Studio.
 
-## Flujo de trabajo
+## Datos de las encuestas
 
-1. Cada tarea es un **Issue** con responsable, hito y criterios de aceptación.
-2. Los cambios se hacen en una rama (`docs/nombre-tarea`, `feature/nombre-tarea`) y entran a `main` mediante **pull request** revisado por otro integrante.
-3. El avance se sigue en el tablero de **GitHub Projects**.
+Los registros recopilados se utilizan como fuente de información para el trabajo estadístico.
+
+Se busca trabajar con respuestas reales de usuarios sobre sus experiencias con los proveedores de Internet en Bolivia. Los datos deben conservar su procedencia y no deben presentarse registros simulados como si fueran respuestas reales.
+
+Los archivos CSV permiten organizar la información y facilitar su utilización en el análisis del proyecto.
+
+## Control de versiones
+
+El proyecto utiliza GitHub para conservar el código fuente y registrar los cambios realizados durante su desarrollo.
+
+Se procura mantener una organización del trabajo mediante commits y ramas, preservando los avances de cada etapa del proyecto.
+
+---
+
+**DataStats — Ingeniería de Sistemas · Probabilidad y Estadística · 2026**
